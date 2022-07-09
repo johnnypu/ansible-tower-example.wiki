@@ -1,0 +1,5 @@
+Clusternet (Cluster Internet) is Tencent's open source multi-cluster and application management software. Whether clusters are running on public cloud, private cloud, hybrid cloud or edge cloud, Clusternet allows you to manage/access them as if they were running locally. K8s API centrally deploys and coordinates multi-cluster applications and services. Through the Addon plug-in method, users can install, operate, and integrate with one click, and easily manage millions of Kubernetes clusters, just as free and convenient as accessing the Internet.
+
+​
+
+Clusternet is designed for future hybrid cloud, distributed cloud and edge computing scenarios, and supports the access and management of massive clusters. The flexible cluster registration capability can adapt to the cluster management needs under various complex network conditions, and is simplified by compatible cloud-native Kubernetes APIs. User management and operation and maintenance costs accelerate the cloud-native transformation of user business.
